@@ -1,0 +1,16 @@
+{
+  "todos": [
+    {
+	    "id": "1",
+	    "title": "할일 1",
+	    "completed": false,
+	    "createdAt": "2026-03-18T12:00:00.000Z"
+	  },
+    {
+	    "id": "2",
+	    "title": "할일 2",
+	    "completed": false,
+	    "createdAt": "2026-03-19T12:00:00.000Z"
+	  }
+  ]
+}
